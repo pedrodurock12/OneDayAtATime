@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 🌙 BASE THEME (SEU APP NORMAL) -->
+    <style name="Base.Theme.OneDayAtATime" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- cores (opcional, mas recomendado) -->
+        <!-- <item name="colorPrimary">@color/my_primary</item> -->
+
+    </style>
+
+    <!-- 🎯 THEME PRINCIPAL DO APP -->
+    <style name="Theme.OneDayAtATime" parent="Base.Theme.OneDayAtATime" />
+
+    <!-- 🚀 SPLASH SCREEN THEME -->
+    <style name="Theme.OneDayAtATime.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="android:windowBackground">@color/white</item>
+
+    </style>
+
+
+</resources>

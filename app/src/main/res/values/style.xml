@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 🎯 TEXTO -->
+    <style name="TitleText">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/textPrimary</item>
+    </style>
+
+    <style name="SubtitleText">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/textSecondary</item>
+    </style>
+
+
+    <!-- 🔘 BOTÃO (MaterialButton) -->
+    <style name="AppButton" parent="Widget.Material3.Button">
+        <item name="android:layout_height">50dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/textPrimary</item>
+        <item name="backgroundTint">@color/buttonGray</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="rippleColor">@color/buttonRipple</item>
+    </style>
+
+
+    <!-- ✏️ EDITTEXT -->
+    <style name="AppEditText">
+        <item name="android:layout_height">50dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textColor">@color/textPrimary</item>
+        <item name="android:textColorHint">@color/textSecondary</item>
+        <item name="android:background">@drawable/edittext_bg</item>
+    </style>
+
+</resources>
+

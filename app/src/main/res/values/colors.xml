@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#6C8EF5</color>
+    <color name="secondary">#A88BEB</color>
+    <color name="background">#F5F7FB</color>
+    <color name="textPrimary">#2E3A59</color>
+    <color name="textSecondary">#7A8CA5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="buttonGray">#E0E0E0</color>
+    <color name="buttonRipple">#CCCCCC</color>
+    <color name="red">#D32F2F</color>
+</resources>
